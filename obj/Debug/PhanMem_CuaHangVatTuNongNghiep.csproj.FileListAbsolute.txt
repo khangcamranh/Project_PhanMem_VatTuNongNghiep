@@ -1,0 +1,15 @@
+D:\DuLieuBaiTap\.NET_winforms\PhanMem_CuaHangVatTuNongNghiep\bin\Debug\PhanMem_CuaHangVatTuNongNghiep.exe.config
+D:\DuLieuBaiTap\.NET_winforms\PhanMem_CuaHangVatTuNongNghiep\bin\Debug\PhanMem_CuaHangVatTuNongNghiep.exe
+D:\DuLieuBaiTap\.NET_winforms\PhanMem_CuaHangVatTuNongNghiep\bin\Debug\PhanMem_CuaHangVatTuNongNghiep.pdb
+D:\DuLieuBaiTap\.NET_winforms\PhanMem_CuaHangVatTuNongNghiep\bin\Debug\FontAwesome.Sharp.dll
+D:\DuLieuBaiTap\.NET_winforms\PhanMem_CuaHangVatTuNongNghiep\obj\Debug\PhanMem_CuaHangVatTuNongNghiep.csproj.AssemblyReference.cache
+D:\DuLieuBaiTap\.NET_winforms\PhanMem_CuaHangVatTuNongNghiep\obj\Debug\PhanMem_CuaHangVatTuNongNghiep.MainForm.resources
+D:\DuLieuBaiTap\.NET_winforms\PhanMem_CuaHangVatTuNongNghiep\obj\Debug\PhanMem_CuaHangVatTuNongNghiep.Properties.Resources.resources
+D:\DuLieuBaiTap\.NET_winforms\PhanMem_CuaHangVatTuNongNghiep\obj\Debug\PhanMem_CuaHangVatTuNongNghiep.csproj.GenerateResource.cache
+D:\DuLieuBaiTap\.NET_winforms\PhanMem_CuaHangVatTuNongNghiep\obj\Debug\PhanMem_CuaHangVatTuNongNghiep.csproj.CoreCompileInputs.cache
+D:\DuLieuBaiTap\.NET_winforms\PhanMem_CuaHangVatTuNongNghiep\obj\Debug\PhanMem_.329CC968.Up2Date
+D:\DuLieuBaiTap\.NET_winforms\PhanMem_CuaHangVatTuNongNghiep\obj\Debug\PhanMem_CuaHangVatTuNongNghiep.exe
+D:\DuLieuBaiTap\.NET_winforms\PhanMem_CuaHangVatTuNongNghiep\obj\Debug\PhanMem_CuaHangVatTuNongNghiep.pdb
+D:\DuLieuBaiTap\.NET_winforms\PhanMem_CuaHangVatTuNongNghiep\obj\Debug\PhanMem_CuaHangVatTuNongNghiep.frmDangNhap.resources
+D:\DuLieuBaiTap\.NET_winforms\PhanMem_CuaHangVatTuNongNghiep\obj\Debug\PhanMem_CuaHangVatTuNongNghiep.frmNhanVien.resources
+D:\DuLieuBaiTap\.NET_winforms\PhanMem_CuaHangVatTuNongNghiep\obj\Debug\PhanMem_CuaHangVatTuNongNghiep.exe.config
